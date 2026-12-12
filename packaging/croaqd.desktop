@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=croaqd
+GenericName=Guitar Configuration
+Comment=Configure the CRKD Les Paul guitar controller
+Exec=croaqd
+Icon=croaqd
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=guitar;controller;crkd;bluetooth;
+StartupWMClass=croaqd

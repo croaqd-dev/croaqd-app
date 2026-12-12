@@ -1,0 +1,5 @@
+#!/bin/sh
+# croaqd finds its fonts and logo at <binary dir>/../resources,
+# so the AppImage only has to start the binary.
+HERE="$(dirname "$(readlink -f "$0")")"
+exec "$HERE/usr/bin/croaqd" "$@"
