@@ -5,7 +5,7 @@ I created this application because I vehemently disagree with the idea that a pi
 
 **NOTE: Windows and MacOS WILL be supported alongside Linux very soon, but right now this app is Linux-only and AppImage-only.**
 
-This README is **NOT** AI-Generated, but much of the code here currently is. The 'croaqd' logo is made by me, and I am committed to barring AI use for any non-code/non-layout aspects of the application. See the [AI Disclosure]() section for more information.
+This README is **NOT** AI-Generated, but much of the code here currently is. The 'croaqd' logo is made by me, and I am committed to barring AI use for any non-code/non-layout aspects of the application. See the [AI Disclosure](https://github.com/croaqd-dev/croaqd-app/blob/main/README.md#ai-disclosure) section for more information.
 
 # Features
 - **Nearly all options from the CRKD CTRL app are able to be modified, including:**
