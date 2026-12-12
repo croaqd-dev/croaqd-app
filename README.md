@@ -3,11 +3,14 @@
 **croaqd** is a free and open source (AGPL 3.0) multi-platform application written in [C3](https://c3-lang.org/) for configuring the [CRKD Guitar Controller (Multi-Platform)](https://crkd.gg/products/lp-bluebuerry-burst-multi-platform) based on reverse-engineering of the CRKD CTRL mobile app and CRKD Guitar Controller firmware. 
 I created this application because I vehemently disagree with the idea that a piece of hardware like this--especially for the price--should have configuration only be possible from a smartphone app with silly "Collect-em-all!" dark patterns and a questionable level of data privacy.
 
-**NOTE: Windows and MacOS WILL be supported alongside Linux very soon, but right now this app is Linux-only and AppImage-only.**
+**NOTE: Windows and MacOS WILL be supported alongside Linux very soon, but right now this app is Linux-only and AppImage-only. This should only be temporary.**
 
-This README is **NOT** AI-Generated, but much of the code here currently is. The 'croaqd' logo is made by me, and I am committed to barring AI use for any non-code/non-layout aspects of the application. See the [AI Disclosure](https://github.com/croaqd-dev/croaqd-app/blob/main/README.md#ai-disclosure) section for more information.
+This README is **NOT** AI-Generated, but the code here currently is. The 'croaqd' logo is made by me, and I am committed to barring AI use for any non-code/non-structural aspects of the application. See the [AI Disclosure/Statement](https://github.com/croaqd-dev/croaqd-app/blob/main/README.md#ai-disclosurestatement) section for more information.
 
 # Features
+- **Controller Configuration can be saved to and loaded from a local file**
+- **Default controller mappings are fully implemented and detailed in the UI**
+- **Designed to be as portable and self-contained as possible**
 - **Nearly all options from the CRKD CTRL app are able to be modified, including:**
   - Button Mapping (Mode 1, Modes 5–8)
   - Strum Bar Sensitivity
@@ -19,8 +22,6 @@ This README is **NOT** AI-Generated, but much of the code here currently is. The
   - USB Polling Rate
   - Input Sync Level
   - Pro Tune Presets (Tune 1–5)
-- **Controller Configuration can be saved to and loaded from a local file**
-- **Default controller mappings are fully implemented and detailed in the UI**
 - **UI and mapping modes for all major games the controller supports or can support, including:***
   - Clone Hero
   - YARG
@@ -29,7 +30,6 @@ This README is **NOT** AI-Generated, but much of the code here currently is. The
   - Fortnite Festival
   - Stage Tour
   - GITADORA / GuitarFreaks
-- **Designed to be as portable and self-contained as possible**
 
 # Installation
 ## Windows (COMING SOON): 
@@ -52,8 +52,9 @@ A: **No, it cannot. That said, CRKD offers a Windows .exe utility on their [Firm
 Q: Will firmware updating ever be added to croaqd?
 A: **I'm looking into whether this can safely (and not illegally) be implemented, but there's a real chance that this WILL NOT EVER BE ADDED TO THE APPLICATION. Do not spam me with issues or pull requests about this.**
 
-# AI Disclosure
+# AI Disclosure/Statement
 This program was made as a spare-time project with the help of Claude on the part of the code and much of the reverse-engineering. This program was also made with the intent of seeing how well the C3 Programming Language could be used to make a multi-platform desktop application, given my professional experience lies mostly with other languages and other variants of C/C++/C#. I have tried to ensure the code is as sensible, human-maintainable, and optimized as possible despite my initial inexperience with C3, and plan to continue full manual review and interrogation of the code as I work on it.
+The 'croaqd' logo is made by me by hand in PhotoPea, and I am committed to barring AI use for any non-code/non-structural aspects of the application. I will never AI-generate logos, vector icons, sounds, graphic design elements, etc. Anything here now is a placeholder built out of code, intentionally leaving space for human art and creativity to shape the look and feel of the app, just as I designed the technical design documents, features, scope, etc without AI and continue to direct and shape it at every turn in lieu of being able to fully contribute code on the same level. These tools are good autocomplete++ and wide-breadth-searching utilities, but they're not anything more than tools, nor should they be. AI will never replace human ingenuity, even if it can regurgitate proper code, identify patterns, and fit lots of pieces together. We must not forsake our responsibility to design and direct with intention what we do and make.
 
 # License, Copyright, Warranty, Et Cetera
 ### **Trademarks and affiliation**
